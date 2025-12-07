@@ -1,0 +1,14 @@
+com\inventory\model\User.class
+com\inventory\util\MailSender$1.class
+com\inventory\servlet\LoanServlet.class
+com\inventory\util\SchedulerListener.class
+com\inventory\servlet\LoginServlet.class
+com\inventory\servlet\ReturnServlet.class
+com\inventory\db\DBUtil.class
+com\inventory\servlet\AdminUsersServlet.class
+com\inventory\servlet\ItemServlet.class
+com\inventory\servlet\RegisterServlet.class
+com\inventory\model\Item.class
+com\inventory\servlet\ReservationServlet.class
+com\inventory\util\MailSender.class
+com\inventory\util\SchedulerListener$1.class
